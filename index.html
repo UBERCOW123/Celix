@@ -23,10 +23,10 @@
                     <span class="brand__mark" aria-hidden="true"></span><span class="brand__word">Celix</span>
                 </a>
                 <div class="nav__links">
-                    <a href="#about"><span class="nav__n">01</span>About</a>
-                    <a href="#products"><span class="nav__n">02</span>Products</a>
-                    <a href="#services"><span class="nav__n">03</span>Services</a>
-                    <a href="#work"><span class="nav__n">04</span>Work</a>
+                    <a href="#about">About</a>
+                    <a href="#products">Products</a>
+                    <a href="#services">Services</a>
+                    <a href="#work">Work</a>
                 </div>
                 <a href="#contact" class="btn btn--signal btn--sm">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
                 <button class="nav__toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">
@@ -35,10 +35,10 @@
             </div>
         </nav>
         <div class="nav__menu glass" id="mobile-menu" hidden>
-            <a href="#about"><span class="nav__n">01</span>About</a>
-            <a href="#products"><span class="nav__n">02</span>Products</a>
-            <a href="#services"><span class="nav__n">03</span>Services</a>
-            <a href="#work"><span class="nav__n">04</span>Work</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
             <a href="#contact" class="btn btn--signal btn--block">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
         </div>
     </header>
@@ -48,7 +48,6 @@
         <section class="hero" id="top" aria-labelledby="hero-title">
             <div class="wrap hero__grid">
                 <div class="hero__copy">
-                    <p class="label hero__kicker"><span class="sq" aria-hidden="true"></span>Celix / Independent software engineering</p>
                     <h1 class="t-display hero__title" id="hero-title">
                         <span class="line"><span style="--i: 0">Software,</span></span>
                         <span class="line"><span style="--i: 1">built with</span></span>
@@ -63,10 +62,9 @@
                     </div>
                 </div>
 
-                <figure class="drawing" aria-labelledby="drawing-caption">
+                <figure class="drawing" aria-hidden="true">
                     <svg class="stack" viewBox="0 0 600 600" aria-hidden="true">
                     <path class="guide" d="M85.5 154V460M414.5 154V460M250 249V555M250 45V19"/>
-                    <g class="dim"><path d="M28 45V569M22 45h12M22 569h12"/><text x="16" y="300" transform="rotate(-90 16 300)" text-anchor="middle">End to end</text></g>
                     <g class="plate plate--3" transform="translate(250 460)">
                     <g class="plate__body">
                     <polygon class="side side--l" points="-164.5,0 0,95 0,109 -164.5,14"/>
@@ -95,28 +93,14 @@
                     <text class="callout" x="210.5" y="5"><tspan class="callout__n">01</tspan> Interface</text>
                     </g></g>
                     </svg>
-                    <figcaption class="label" id="drawing-caption"><span class="fig">Fig. 01</span><span>Exploded view. Interface, logic and data, built as one piece.</span></figcaption>
                 </figure>
-            </div>
-
-            <div class="strip">
-                <div class="wrap strip__inner">
-                    <span class="label strip__on"><span class="led" aria-hidden="true"></span>Open for new projects</span>
-                    <span class="label strip__opt">Contract engineering</span>
-                    <span class="label strip__opt">Greenfield builds</span>
-                    <span class="label strip__opt">Consulting &amp; architecture</span>
-                    <span class="label strip__clock">UK <span data-clock>--:--</span></span>
-                </div>
             </div>
         </section>
 
         <!-- 01 About -->
         <section class="section" id="about" aria-labelledby="about-title">
             <div class="wrap">
-                <header class="sec-head">
-                    <span class="label sec-head__n">01</span>
-                    <h2 class="label" id="about-title">About</h2>
-                </header>
+                <h2 class="label about__label" id="about-title">About</h2>
                 <p class="statement" data-reveal>Celix is a technology business focused on <b>consulting and contracting.</b> We are a small team of student developers with skills across the whole sector, and we would be glad to contribute meaningfully to your project. We develop <b>complete systems</b> and integrate features cleanly into <b>the ones you already run.</b></p>
                 <dl class="specs" data-reveal>
                     <div><dt class="label">Team</dt><dd>Small, student developers</dd></div>
@@ -130,10 +114,6 @@
         <!-- 02 Products -->
         <section class="section section--alu" id="products" data-light aria-labelledby="products-title">
             <div class="wrap">
-                <header class="sec-head">
-                    <span class="label sec-head__n">02</span>
-                    <span class="label">Products</span>
-                </header>
                 <div class="sec-title">
                     <h2 class="t-headline" id="products-title">Two products from Celix.</h2>
                     <p class="lede">Brian keeps a life in order. Aria answers the shop phone.</p>
@@ -141,10 +121,6 @@
 
                 <div class="products" data-reveal>
                     <a href="brian/" class="product">
-                        <div class="product__top">
-                            <span class="led led--brian" aria-hidden="true"></span>
-                            <span class="label">Notes app</span>
-                        </div>
                         <div class="product__screen screen" aria-hidden="true">
                             <div class="mini-line">gym at 7 tomorrow and I still haven't emailed the landlord</div>
                             <div class="filed">
@@ -160,10 +136,6 @@
                     </a>
 
                     <a href="aria/" class="product">
-                        <div class="product__top">
-                            <span class="led led--aria" aria-hidden="true"></span>
-                            <span class="label">Phone assistant</span>
-                        </div>
                         <div class="product__screen screen" aria-hidden="true">
                             <div class="bubble bubble--caller"><small>Caller</small>Can I get a margherita for collection?</div>
                             <div class="bubble bubble--aria"><small>Aria</small>Collection, margherita. That's £11. Ready in twenty minutes.</div>
@@ -181,10 +153,6 @@
         <!-- 03 Services -->
         <section class="section" id="services" aria-labelledby="services-title">
             <div class="wrap">
-                <header class="sec-head">
-                    <span class="label sec-head__n">03</span>
-                    <span class="label">Services</span>
-                </header>
                 <div class="sec-title">
                     <h2 class="t-headline" id="services-title">What we do.</h2>
                 </div>
@@ -212,10 +180,6 @@
         <!-- 04 Work -->
         <section class="section" id="work" aria-labelledby="work-title">
             <div class="wrap">
-                <header class="sec-head">
-                    <span class="label sec-head__n">04</span>
-                    <span class="label">Work</span>
-                </header>
                 <div class="sec-title">
                     <h2 class="t-headline" id="work-title">Selected work.</h2>
                 </div>
@@ -234,7 +198,6 @@
                     </div>
 
                     <figure class="blueprint" data-reveal style="--d: 0.08s" aria-label="Diagram: the C++ client sends JSON-RPC to a Ganache node, which runs the voting contract on Ethereum. The contract serves candidates, takes votes, and backs certificates.">
-                        <p class="label blueprint__head" aria-hidden="true">System</p>
                         <div class="flow" aria-hidden="true">
                             <div class="node"><span class="label">Client</span><b>C++ app</b><small>libcurl, json</small></div>
                             <div class="wire"><span class="label">JSON-RPC</span><i></i><i></i></div>
@@ -256,10 +219,6 @@
         <!-- 05 Process -->
         <section class="section" id="process" aria-labelledby="process-title">
             <div class="wrap">
-                <header class="sec-head">
-                    <span class="label sec-head__n">05</span>
-                    <span class="label">Process</span>
-                </header>
                 <div class="sec-title">
                     <h2 class="t-headline" id="process-title">How an engagement runs.</h2>
                 </div>
@@ -292,10 +251,6 @@
         <!-- 06 Contact -->
         <section class="section" id="contact" aria-labelledby="contact-title">
             <div class="wrap">
-                <header class="sec-head">
-                    <span class="label sec-head__n">06</span>
-                    <span class="label">Contact</span>
-                </header>
 
                 <div class="contact">
                     <div class="contact__copy" data-reveal>
